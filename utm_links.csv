@@ -1,0 +1,7 @@
+base_url,source,medium,campaign,content,link,status
+https://haldenhr.instawp.site/demo/,google,cpc,2027-01_payroll-software,ad-a,https://haldenhr.instawp.site/demo/?utm_source=google&utm_medium=cpc&utm_campaign=2027-01_payroll-software&utm_content=ad-a,ok
+https://haldenhr.instawp.site/demo/,linkedin,paid_social,2027-01_hr-leaders,carousel,https://haldenhr.instawp.site/demo/?utm_source=linkedin&utm_medium=paid_social&utm_campaign=2027-01_hr-leaders&utm_content=carousel,ok
+https://haldenhr.instawp.site/demo/,newsletter,email,2027-01_january-issue,top-button,https://haldenhr.instawp.site/demo/?utm_source=newsletter&utm_medium=email&utm_campaign=2027-01_january-issue&utm_content=top-button,ok
+https://haldenhr.instawp.site/demo/,partner,referral,2027-01_accountant-partners,,https://haldenhr.instawp.site/demo/?utm_source=partner&utm_medium=referral&utm_campaign=2027-01_accountant-partners,ok
+https://haldenhr.instawp.site/webinar/,webinar,email,2027-02_compliance-webinar,,https://haldenhr.instawp.site/webinar/?utm_source=webinar&utm_medium=email&utm_campaign=2027-02_compliance-webinar,ok
+https://haldenhr.instawp.site/demo/,LinkedIn,Paid Social,January Promo,,,source must be lowercase; medium must be lowercase; medium can't contain spaces (use hyphens); campaign must be lowercase; campaign can't contain spaces (use hyphens); source 'LinkedIn' isn't in the allowed list; medium 'Paid Social' isn't in the allowed list; campaign must look like 2027-01_topic-name
